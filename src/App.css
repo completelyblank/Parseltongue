@@ -1,0 +1,53 @@
+.editor-wrapper {
+  position: relative;
+}
+
+.editor-wrapper .cm-editor {
+  background-color: #000000 !important;
+}
+
+.editor-wrapper .cm-gutters {
+  background-color: #000000 !important;
+  border-right: 1px solid #003311 !important;
+}
+
+.editor-wrapper .cm-activeLineGutter {
+  background-color: rgba(0, 255, 65, 0.15) !important;
+}
+
+.editor-wrapper .cm-activeLine {
+  background-color: rgba(0, 255, 65, 0.08) !important;
+  position: relative;
+}
+
+.editor-wrapper .cm-line {
+  padding: 2px 0;
+}
+
+.editor-wrapper .cm-cursor {
+  border-left-color: #00ff41 !important;
+  border-left-width: 2px !important;
+}
+
+.editor-wrapper .cm-selectionBackground {
+  background-color: rgba(0, 255, 65, 0.2) !important;
+}
+
+/* Custom scrollbar */
+.editor-wrapper .cm-scroller::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.editor-wrapper .cm-scroller::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+.editor-wrapper .cm-scroller::-webkit-scrollbar-thumb {
+  background: #006622;
+  border-radius: 4px;
+}
+
+.editor-wrapper .cm-scroller::-webkit-scrollbar-thumb:hover {
+  background: #00ff41;
+}
